@@ -3,6 +3,10 @@
 정상=0, 반칙=1. 공식 ImageNet-1K 가중치를 로드한 뒤 분류기를 2개 출력으로 교체합니다.
 원본 이미지를 수정하지 않으며 HEIC/HEIF/JPG/PNG 등을 읽습니다.
 
+## 시스템 아키텍처
+
+![마우스패드 손 이탈 분류 시스템 아키텍처](docs/architecture.png)
+
 ## 환경 준비
 
 공식 Mamba 연산은 CUDA 확장에 의존합니다. NVIDIA GPU가 있는 Linux 또는 Windows의 WSL2 Ubuntu 환경을 사용하세요.
